@@ -18,8 +18,8 @@
 ## Запуск
 
 ```bash
-git clone https://github.com/rtsymbalenko/cs-practice
-cd cs-practice
+git clone https://github.com/rtsymbalenko/Spotify-Dataset-Analysis
+cd Spotify-Dataset-Analysis
 python src/analysis.py
 ```
 
